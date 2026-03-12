@@ -1,0 +1,4 @@
+USER INPUT: hello there
+--------------------
+AI RESPONSE:
+Hello there! How can I help you today?
